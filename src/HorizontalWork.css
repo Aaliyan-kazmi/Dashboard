@@ -1,0 +1,152 @@
+.Horizontal_SideBar {
+  display: none;
+}
+
+.Horizontal_asideBar {
+  display: none;
+}
+
+.Main-Content_horizontal {
+  width: 1200px;
+  /* background-color: red; */
+  /* padding: 10px; */
+  margin-left: 0px;
+  margin: auto;
+  position: relative;
+}
+
+.Main-Content-horizontal {
+  width: 100%;
+  /* background-color: aqua; */
+  padding: 10px;
+  margin-left: 0px;
+}
+.Horizontal_navbar_set_sideBar {
+  margin-left: 0px !important;
+}
+
+.HorizontalWork-none {
+  display: none;
+}
+
+.Horizontal-Logo {
+  /* background-color: blue; */
+  width: 120px;
+  padding: 10px;
+}
+
+.Horizontal-Logo img {
+  width: 100%;
+  height: auto;
+}
+.horizontal__navbar {
+  padding: 3px;
+  background-color: #fff;
+  position: fixed;
+  width: 100%;
+  top: 70px;
+  left: 0px;
+}
+
+.horizontal_second_navbar {
+  width: 1200px;
+  margin: auto;
+}
+
+.custom-right-dark {
+  background-color: #292e32 !important;
+}
+
+.dropdown-custom-right ul {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-left: 15px;
+}
+
+.nav-item_Icon {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 1.4rem;
+  /* background-color: blueviolet; */
+  color: #6d7080;
+  padding: 10px;
+  text-transform: capitalize;
+  position: relative;
+}
+.custom-right-dark .nav-item_Icon:hover {
+  color: #fff !important;
+}
+.nav-item_Icon:hover {
+  color: #405189;
+}
+
+.hover_dropdown {
+  background-color: #ffffff;
+  padding: 10px;
+  position: absolute;
+  left: 0;
+  top: 41px;
+  border-radius: 3px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+.custom-right-dark .hover_dropdown {
+  background-color: #292e32;
+}
+.nav-item_Icon:hover .hover_dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.hover_dropdown ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-item_Icon .main_Icons {
+  color: #405189;
+}
+
+.hover_dropdown-list {
+  /* background-color: burlywood; */
+  padding-left: 12px;
+  font-size: 1.3rem;
+  width: 140px;
+  margin: 3px 0px;
+  color: #6d7080;
+  text-transform: capitalize;
+}
+
+.PageContent_horizontal {
+  margin-top: 115px;
+}
+
+/* two coloum works  */
+
+.twoColoum_SideBar {
+  left: 59px;
+}
+.twoColoum_SideBar-remove {
+  left: 0px;
+}
+
+.Main-Content-twoColoum {
+  width: calc(100% - 306px);
+  margin-left: 246px;
+}
+
+.navbar_set_sideBar-twoColoum {
+  margin-left: 305px !important;
+  background-color: #405189;
+}
+
+/* Layout Width woks start  */
+
+/* TopbarColor */

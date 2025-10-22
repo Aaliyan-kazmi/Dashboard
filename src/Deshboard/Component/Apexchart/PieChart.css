@@ -1,0 +1,52 @@
+.store-visits-source {
+  /* min-height: 333px; */
+  position: relative;
+  margin-top: 10px;
+}
+
+.ApexChart {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.apexcharts-legend {
+  /* padding: !important; */
+  gap: 5px;
+  /* background-color: #7c7f90; */
+}
+
+.apexcharts-legend-series {
+  gap: 10px;
+}
+
+.Chart-pipe {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.apexcharts-legend-text {
+  font-size: 13px;
+  font-family: "Poppins", sans-serif !important;
+  color: #878a99 !important;
+  letter-spacing: 0.6px;
+  margin-left: -20px;
+  /* background-color: rebeccapurple; */
+}
+
+.WavesChart {
+  /* padding: 10px; */
+  /* background-color: red; */
+  width: 100%;
+}
+
+.WavesChart {
+  width: 100%;
+  /* background: #fff;  */
+  /* border-radius: 12px; */
+  padding: 5px;
+  /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); */
+}

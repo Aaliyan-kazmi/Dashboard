@@ -1,0 +1,360 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap");
+@import "tailwindcss";
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+}
+
+:root {
+  /* --primary-Deshboard-bg: */
+  --primary-menu-title-color-light: #838fb9;
+  --Primary-vertical-menu-bg: #405189;
+  --Primary-common-text-light: #abb9e8;
+  --Primary-common-text-dark: #7c7f90;
+  --primary-menu-title-dark: #5f6270;
+  --primary-header-item-sub-color: #878a99;
+  --primary-Overlay-bg: rgb(33 37 41 / 20%);
+
+  --primary-dark-Theme-bg: black;
+  --primary-dark-Theme-text: black;
+  --primary-dark-Theme-hover: black;
+  --primary-menu-sub-item-color-light: #abb9e8;
+
+  /* dark work start */
+  --primary-Customizer-Dark-bg: #212529;
+  --Primary-menu-bg-dark: #212529;
+  --Primary-dark_bg_nav: #292e32;
+  --Primary-dark-profolio-bg: #31373c;
+
+  --Primary-dark_search-bg: #202328;
+  --Primary-dark-profile_dropdown_bg: #292e33;
+  --Primary-dark-bg-deshboard: #1a1d21;
+
+  --Primary-dark-revenue-orders: #25282c;
+
+  /* --primary-menu-sub-item-color-dark */
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #495057 !important;
+}
+body {
+  position: relative;
+}
+
+li {
+  list-style: none;
+}
+
+.Dark_Mood {
+  background-color: #405189;
+  padding: 8px;
+  font-size: 15px;
+  color: #fff;
+  cursor: pointer;
+  position: fixed;
+  right: 50px;
+  /* z-index: 1000; */
+  top: 50px;
+}
+
+.side-Bar-set {
+  top: 130px;
+}
+
+.main_Icons {
+  color: #fff;
+}
+
+.GoToTopBtn {
+  background-color: #f06548;
+  color: #fff;
+  position: fixed;
+  position: fixed;
+  bottom: 110px;
+  right: 38px;
+  z-index: 1000;
+  padding: 9px 8px;
+  display: block;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* SideBar webkit */
+
+.SideBar::-webkit-scrollbar {
+  width: 7px;
+  background-color: transparent;
+}
+
+.SideBar:hover::-webkit-scrollbar {
+  width: 7px;
+}
+
+.SideBar:hover::-webkit-scrollbar-thumb {
+  background-color: #7c87aa;
+  border-radius: 10px;
+}
+
+.menu-hover-dropdown {
+  width: 300px;
+  height: 10px;
+  background-color: blue;
+  position: absolute;
+  z-index: 20;
+  right: 0px;
+}
+
+.aside_icons-light {
+  font-size: 22px;
+  color: #fff;
+}
+
+.text-muted {
+  color: #878a99;
+}
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.col-revenue-sm {
+  width: 30%;
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 3px;
+}
+
+.col-Top-Sellers {
+  width: 50%;
+  padding: 10px 0px;
+  background-color: #fff;
+  margin-top: 40px;
+  border-radius: 3px;
+  overflow-x: hidden;
+}
+
+.Technologies-Sellers {
+  overflow-x: auto;
+  /* width: 480px; */
+}
+
+.Col-Visits-Source {
+  width: 33%;
+  /* padding: 10px; */
+  background-color: #fff;
+  margin-top: 10px;
+  border-radius: 3px;
+  /* padding-bottom: 35px; */
+}
+
+.Col-Source-table {
+  width: 65%;
+  margin-top: 10px;
+  /* padding: 10px; */
+  border-radius: 3px;
+  background-color: #fff;
+}
+
+.card-body-chart {
+  width: 100%;
+  /* background-color: rebeccapurple; */
+  padding: 10px;
+  position: relative;
+}
+
+/* Top-Company-selling */
+.Top-Company-selling {
+  width: 100%;
+  min-width: 600px;
+  overflow: inherit;
+  max-height: 406px !important;
+  overflow-y: auto;
+  padding: 4px 0px;
+  /* background-color: #878a99; */
+}
+.company-Row {
+  width: 100%;
+  /* background-color: turquoise; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding-left: 8px;
+  border-bottom: 1px solid rgb(206, 203, 203);
+}
+
+.company-Row:hover {
+  background-color: rgb(243 246 249);
+}
+
+.Company-logo {
+  width: 45px;
+  height: 45px;
+}
+
+.Company-logo img {
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+}
+
+.company-title {
+  padding: 0px 12px;
+  font-size: 1.3rem;
+  width: 130px;
+}
+
+.company-title h5 {
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.company-Work {
+  padding: 10px;
+  width: 150px;
+}
+.Company_rating {
+  display: flex;
+  gap: 10px;
+}
+.Company_rating h5 {
+  font-weight: 500;
+}
+
+.Company_rating .RiBarChartFill {
+  color: rgb(10 179 156);
+}
+
+/* extra work */
+.full_header {
+  left: 0px;
+  width: 100%;
+  margin-left: 0px;
+}
+
+.Main-full-Content {
+  width: 100%;
+  margin-left: -10px;
+
+  transition: all 0.4s ease;
+}
+
+.WavesChart_section {
+  width: 100%;
+}
+
+.Setting_work {
+  width: 45px;
+  background-color: #2385ba;
+  height: 45px;
+  padding: 5px;
+  position: fixed;
+  bottom: 42px;
+  right: 32px;
+  color: #fff;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.Setting_work .setting_theme {
+  animation: rotate360 2s linear infinite;
+}
+@keyframes rotate360 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.Overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: var(--primary-Overlay-bg);
+  z-index: 1001;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.Overlay_active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all;
+}
+
+.Table-container thead {
+  padding: 2px 10px;
+}
+
+.Profit-up,
+.Profit-up p {
+  color: rgb(10 179 156) !important;
+}
+.Profit-Down,
+.Profit-Down p {
+  color: rgb(240 101 72) !important;
+}
+
+.fakeButton {
+  position: fixed;
+  padding: 10px;
+  font-size: 14px;
+  bottom: 70px;
+  right: 20%;
+  color: black;
+  font-weight: 500;
+  background-color: rosybrown;
+}
+
+.custom-radio {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1px solid #405189;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1px;
+}
+
+.custom-radio:checked {
+  background-color: #405189;
+  border-color: #0ab39c;
+}
+
+.custom-radio:checked::after {
+  content: "✔";
+  color: white;
+  font-size: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -55%);
+}

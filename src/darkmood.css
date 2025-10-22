@@ -1,0 +1,323 @@
+.sidebar-background-dark {
+  background-color: var(--Primary-menu-bg-dark);
+}
+
+.text-common-dark {
+  color: var(--Primary-common-text-dark);
+}
+
+.text-common-dark li span::before {
+  background-color: var(--Primary-common-text-dark) !important;
+}
+
+.menu-title-dark {
+  color: var(--primary-menu-title-dark);
+}
+
+.dark-mode-heading h1,
+.dark-mode-heading h2,
+.dark-mode-heading h3,
+.dark-mode-heading h4,
+.dark-mode-heading h5,
+.dark-mode-heading h6 {
+  color: #ced4da !important;
+}
+
+.menu-bg-dark {
+  background-color: var(--Primary-menu-bg-dark) !important;
+}
+
+.dark_bg_nav {
+  background-color: var(--Primary-dark_bg_nav);
+}
+.dark-profolio-bg {
+  background-color: var(--Primary-dark-profolio-bg);
+}
+
+.dark_search-bg {
+  background-color: var(--Primary-dark_search-bg);
+}
+
+.dark-userdata h3 {
+  color: #e9ecef;
+}
+
+.dark-userdata h5 {
+  color: #878a99;
+}
+
+.dark-profile_dropdown_bg {
+  background-color: var(--Primary-dark-profile_dropdown_bg);
+  right: 10px;
+}
+
+.dark-profile_dropdown_bg span {
+  color: #adb5bd;
+}
+
+.dark-profile_dropdown_bg .dropdown-item-profile:hover {
+  background-color: #2f343a;
+}
+
+.dark-profile_dropdown_bg h6 {
+  color: #878a99 !important;
+}
+
+.Dropdown-Navbar-dark-bg {
+  background-color: var(--Primary-dark-profile_dropdown_bg);
+}
+/*  */
+
+.Dropdown-Navbar-dark-bg .dropdown-icon-item:hover {
+  background-color: #2f343a;
+}
+.Dropdown-Navbar-dark-bg .dropdown-icon-item span {
+  color: #adb5bd;
+}
+
+.Dropdown-Navbar-dark-bg .Web-All-App .View-All-App {
+  background-color: rgb(41 156 219 / 15%);
+}
+.Dropdown-Navbar-dark-bg .Web-All-App .View-All-App:hover {
+  background-color: #299cdb;
+}
+
+.dark-bg-deshboard {
+  background-color: var(--Primary-dark-bg-deshboard);
+}
+
+.dark-revenue-orders {
+  background-color: var(--Primary-dark-revenue-orders);
+}
+
+.menu-bg-dark .card-header {
+  border-bottom: 1px solid #32383e;
+  /* rgba(var(--vz-light-rgb),var(--vz-bg-opacity))!important */
+}
+
+.menu-bg-dark .avatar-sm {
+  background-color: rgb(40 43 46);
+}
+.menu-bg-dark .Table-product-selling-row,
+.menu-bg-dark .company-Row {
+  border-bottom: 1px solid #32383e;
+}
+
+.menu-bg-dark .Table-product-selling-row:hover,
+.menu-bg-dark .company-Row:hover {
+  background-color: #2f343a;
+}
+/* #32383e */
+.menu-bg-dark .page-item {
+  border: 1px solid #32383e;
+  color: #d9dce7;
+}
+
+.menu-bg-dark .page-item-active {
+  background-color: #405189;
+  color: #fff;
+}
+
+.menu-bg-dark .Table-container thead {
+  background-color: #282b2e;
+  border-bottom: 1px solid #32383e;
+  border-top: 1px solid #32383e;
+}
+
+.menu-bg-dark .table-row-set td {
+  color: #ced4da !important;
+  /* background-color: red; */
+}
+
+.menu-bg-dark .table-row-set .customerID {
+  color: rgb(64 81 137) !important;
+}
+.menu-bg-dark .table-row-set .amount {
+  color: #10b981 !important;
+}
+
+.menu-bg-dark .year_buttons button {
+  /* font-size: 13px; */
+  background-color: rgb(53 119 241 / 15%) !important;
+  color: #3577f1;
+}
+
+.menu-bg-dark .year_buttons button:hover {
+  background-color: #3577f1;
+  color: #fff !important;
+}
+
+.menu-bg-dark .progress-country {
+  background-color: var(--Primary-menu-bg-dark);
+}
+
+.menu-bg-dark .progress-percentage {
+  color: #ced4da !important;
+}
+.dark-product-Success-btn {
+  color: #0ab39c;
+  background-color: rgb(10 179 156 / 15%);
+}
+
+.btn-soft-info-dark {
+  color: #299cdb;
+  background-color: rgb(41 156 219 / 15%);
+}
+
+/* .btn-soft-info-dark:hover {
+  background-color: #299cdb;
+  color: #fff !important;
+} */
+
+.downArrow {
+  transform: rotate(95deg);
+  margin-bottom: 4px;
+}
+
+.menu-bg-dark .reviews-Rating {
+  background-color: rgb(40 43 46);
+}
+
+.menu-bg-dark .reviews-Rating p {
+  color: #ced4da;
+}
+
+.menu-bg-dark .rating_progress {
+  background-color: transparent;
+}
+
+.menu-bg-dark .progress-bg {
+  background-color: #2a2d31;
+}
+
+.menu-bg-dark .activie_icon {
+  background-color: rgb(10 179 156 / 15%);
+  z-index: 10;
+}
+.menu-bg-dark .acitivity-item::after {
+  background-color: #32383e;
+}
+
+.menu-bg-dark .acitivity_images {
+  border: 1px solid #32383e;
+}
+
+.Dropdown-Navbar-dark-bg .avatar-sm {
+  background-color: rgb(40 43 46);
+  border-radius: 50px;
+}
+.Dropdown-Navbar-dark-bg .avatar-sm img {
+  padding: 4px;
+}
+
+.Dropdown-Navbar-dark-bg .item-cart-dropdown:hover {
+  background-color: #2f343a;
+}
+.Dropdown-Navbar-dark-bg .cart_title {
+  border-color: #32383e;
+}
+.Dropdown-Navbar-dark-bg .cart_title span {
+  background-color: rgb(247 184 75 / 15%);
+}
+
+/* .nav-item-waves_active-dark {
+    background-color: #292e33;
+  } */
+
+.dark-bd-sidebar {
+  background-color: var(--Primary-menu-bg-dark);
+}
+
+.dark-bd-sidebar .nav-item-dropDown span {
+  color: #7c7f90 !important;
+}
+
+.search-bg-dark {
+  background-color: #292e33;
+}
+
+.search-bg-dark .setup_find {
+  background-color: rgb(53 119 241 / 15%);
+  color: #3577f1;
+}
+.search-bg-dark .setup_find:hover {
+  background-color: #3577f1;
+  color: #fff;
+}
+
+.search-bg-dark .Analytics-Dashboard span {
+  color: #b9bfc4;
+}
+
+.search-bg-dark .Analytics-Dashboard:hover {
+  background-color: #2f343a;
+}
+
+.lightSideBar {
+  background-color: #ffffff !important;
+}
+
+.lightSideBar .main_Icons {
+  color: #405189 !important;
+}
+
+.lightSideBar .dashboard-line span {
+  color: #405189 !important;
+}
+
+.lightSideBar .nav-item-dropDown {
+  color: #7c7f90;
+}
+
+.lightSideBar .nav-item-dropDown span::before {
+  background-color: #7c7f90;
+}
+
+.lightSideBar .nav_active {
+  color: #405189 !important;
+}
+
+.GradientSideBar {
+  background: linear-gradient(to right, #405189, #0ab39c);
+}
+
+.siderbar_Gradient {
+  display: flex;
+  padding: 10px;
+  gap: 8px;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  max-height: 0;
+  transition: all 0.5s ease;
+}
+
+/* When active → show it smoothly */
+.siderbar_Gradient_active {
+  opacity: 1;
+  visibility: visible;
+  max-height: 500px; /* adjust according to your sidebar size */
+}
+
+.child_Gradient {
+  width: 29px;
+  height: 29px;
+  padding: 4px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* gap: 10px; */
+}
+
+.Gradient_3 {
+  background: linear-gradient(to right, #1a1d21, #405189);
+}
+
+.Gradient_2 {
+  background: linear-gradient(to right, #299cdb, #3577f1) !important;
+}
+
+.Gradient_1 {
+  background: linear-gradient(to right, #405189, #0ab39c) !important;
+}

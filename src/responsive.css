@@ -1,0 +1,234 @@
+@media screen and (max-width: 1200px) {
+  .row-Earning,
+  .row {
+    flex-wrap: wrap;
+  }
+  .col-earning {
+    width: 48%;
+  }
+  .col-revenue-lg,
+  .col-revenue-sm,
+  .col-Top-Sellers,
+  .Col-Visits-Source,
+  .Col-Source-table {
+    width: 100%;
+  }
+  .UserData {
+    display: none;
+  }
+  .user_profile_dropDown {
+    top: 63px;
+  }
+  .container-Revenue {
+    margin-top: -17px;
+  }
+  .col-revenue-sm,
+  .col-Top-Sellers,
+  .card-header {
+    margin-top: 16px;
+  }
+}
+
+@media screen and (max-width: 1030px) {
+  .SideBar {
+    left: -350px; /* default hidden */
+  }
+  .SideBar_active {
+    left: 0px;
+  }
+  .navbar_set_asideBar {
+    margin-left: 55px;
+    /* background-color: brown !important; */
+    padding: 10px;
+  }
+  .Navbar_55_Responsive {
+    margin-left: 55px !important;
+    /* background-color: yellow; */
+    /* padding: 10px; */
+  }
+  .Navbar_255_Responsive {
+    margin-left: 255px !important;
+    /* background-color: pink; */
+    /* padding: 10px; */
+  }
+  .mainContent-100-responsive {
+    width: 91%;
+    margin-left: 7px;
+    transition: all 0.4s ease;
+  }
+  .mainContent-250-responsive {
+    width: calc(100% - 250px);
+    margin-left: 190px;
+  }
+  .aside_Bar .asider_bar_logo {
+    width: 60px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .Good-morning {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .calendar-product {
+    gap: 0px;
+  }
+  .Add-Product-Success {
+    margin-right: 15px;
+  }
+  .deshboard-page-work {
+    padding-left: 0px;
+  }
+}
+.responsive_arrow {
+  display: none;
+}
+@media screen and (max-width: 768px) {
+  .aside_Bar,
+  .SideBar,
+  .Arrow_Icon-left,
+  .dropdown_searchbar {
+    display: none;
+  }
+  .Navbar_55_Responsive {
+    margin-left: 0px !important;
+    /* background-color: red; */
+    padding-left: 7px;
+  }
+  .responsive_arrow {
+    display: block;
+  }
+  .mainContent-250-responsive {
+    width: 91%;
+    margin-left: 7px;
+    transition: all 0.4s ease;
+  }
+  .Navbar_255_Responsive {
+    margin-left: 0px !important;
+  }
+  .mainContent-100-responsive {
+    width: 100%;
+    margin: 0px;
+  }
+  .row-Earning {
+    margin: 0px;
+    margin-bottom: 10px;
+  }
+  .Good-morning {
+    padding: 4px 10px;
+  }
+  .Setting_work {
+    display: none;
+  }
+  .col-earning {
+    width: 100%;
+  }
+  .Search_bar {
+    display: none;
+  }
+  .search_bar_responsive {
+    display: flex;
+    margin-top: 4px;
+  }
+  .GoToTopBtn {
+    bottom: 26px;
+  }
+}
+
+@media screen and (max-width: 710px) {
+  .search_dropDwon_bar {
+    left: 0px;
+    /* display: none; */
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .Dropdown-Navbar,
+  .Cart_dropDown,
+  .Notifications_dropdown {
+    width: 100%;
+    position: fixed;
+    padding: 10px 0px;
+    top: 63px;
+    /* display: none; */
+  }
+  .Notifications_dropdown {
+    right: 0px;
+  }
+  .header-notification {
+    border-radius: 13px;
+  }
+  .dropdown-icon-item {
+    width: 33%;
+  }
+  .Web-All-App,
+  .cart_title {
+    padding: 14px 20px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .topbar-head-dropdown:nth-child(5),
+  .topbar-head-dropdown:nth-child(6) {
+    display: none;
+  }
+  /* .search_dropDwon_bar {
+    left: -10px;
+  } */
+  .search_dropDwon_bar {
+    width: 300px;
+    left: -60px;
+    right: auto;
+    top: 42px;
+  }
+  .Navbar-Rightside {
+    gap: 3px;
+  }
+  .topbar-head-dropdown {
+    width: 36px;
+    height: 40px;
+  }
+  .border-dashed {
+    width: 50%;
+  }
+  .card-header {
+    margin-top: 0px;
+  }
+  .user_data {
+    padding: 0px;
+    margin-left: 0px;
+  }
+
+  .Showing-result {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+@media screen and (max-width: 430px) {
+  .user_profile_dropDown {
+    top: 40px;
+    right: -4px;
+  }
+  .Dropdown-Navbar,
+  .Cart_dropDown,
+  .Notifications_dropdown {
+    top: 50px;
+  }
+  .search_dropDwon_bar {
+    width: 100%;
+    left: 0px;
+    position: fixed;
+    top: 49px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .Col-Visits-Source
+    .apexcharts-legend.apx-legend-position-bottom.apexcharts-align-center,
+  .apexcharts-legend.apx-legend-position-top.apexcharts-align-center {
+    width: 99% !important;
+    left: 1px !important;
+  }
+  .PageContent {
+    padding: 20px 10px;
+  }
+}
